@@ -5,8 +5,8 @@ The store app is a software that helps customers purchase products from your bus
 ## Functionality
 - add a new customer ("sign up")
 - search customers by name("log in")
-- view location inventory
-- place orders to store locations for customers
+- view storefront inventory
+- place orders to store storefront for customers
 - The customer should be able to purchase multiple products
 - view order history of customer
 - view order history of location
@@ -16,7 +16,7 @@ The store app is a software that helps customers purchase products from your bus
 
 ## Models
 - Customer
-- Location
+- StoreFront
 - Orders
 - Product
 
